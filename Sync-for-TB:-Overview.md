@@ -6,7 +6,7 @@ By connecting several Thunderbird installations to this database, all will provi
 
 Your data can be automatically replicated to and from the central database. So keeping network latency in mind, all Thunderbird installations can always be in sync. 
 
-The central database can be a commercial service (such as Cloudant by IBM), or it can be installed individually on your PC or server (at minimum for Windows, Linux, Mac). To me, this installations seems easier than to try NextCloud or similiar.
+The central database can be a commercial service (such as Cloudant by IBM), or it can be installed individually on your PC or server (at minimum for Windows, Linux, Mac). To me, this installation seems easier than to try NextCloud or similiar.
 
 # Database Installation
 
