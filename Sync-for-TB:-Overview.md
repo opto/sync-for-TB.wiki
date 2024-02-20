@@ -8,7 +8,7 @@ The central database can be a commercial service (such as Cloudant by IBM), or i
 
 # Database Installation
 
-Download Apache CloudDB from https://couchdb.apache.org/#download and install to your computer/server.
+Download Apache CouchDB from https://couchdb.apache.org/#download and install to your computer/server.
 
 Set administrator user and password. More settings will be described in a later version of this wiki.
 You may need to open port 5984 in yor firewall, in order to access the database from other computers. For http access, only do this in your private network or using VPN, because data will not be encrypted.
