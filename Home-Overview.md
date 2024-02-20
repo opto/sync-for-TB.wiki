@@ -1,0 +1,16 @@
+Welcome to the sync-for-TB wiki!
+
+This addon can/will sync selected Thunderbird items (currently tags) to a central database.
+
+By connecting several Thunderbird installations to this database, all will provide the same items.
+
+The central database can be a commercial service (such as Cloudant by IBM), or it can be installed individually on your PC or server (at minimum for Windows, Linux, Mac). To me, this installations seems easier than to try NextCloud or similiar.
+
+# Database Installation
+
+Download Apache CloudDB from https://couchdb.apache.org/#download and install to your computer/server.
+
+Set administrator user and password. More settings will be described in a later version of this wiki.
+You may need to open port 5984 in yor firewall. For http access, only do this in your private networkor using VPN, because data will not be encrypted.
+
+More info on https acces will follow.
