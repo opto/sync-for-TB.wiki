@@ -11,6 +11,6 @@ The central database can be a commercial service (such as Cloudant by IBM), or i
 Download Apache CloudDB from https://couchdb.apache.org/#download and install to your computer/server.
 
 Set administrator user and password. More settings will be described in a later version of this wiki.
-You may need to open port 5984 in yor firewall. For http access, only do this in your private networkor using VPN, because data will not be encrypted.
+You may need to open port 5984 in yor firewall. For http access, only do this in your private network or using VPN, because data will not be encrypted.
 
-More info on https acces will follow.
+More info on https access will follow.
