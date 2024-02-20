@@ -16,3 +16,11 @@ Set administrator user and password. More settings will be described in a later 
 You may need to open port 5984 in yor firewall, in order to access the database from other computers. For http access, only do this in your private network or using VPN, because data will not be encrypted.
 
 More info on https access will follow.
+
+# Setting up in Thunderbird
+
+Install the addon and open its options tab (Extra->addons, search on addons.thunderbird.net or use cog wheel-> install from file).
+
+Set database name with user/password as indicated, connect, then load the Thunderbird items into the database inside the addon. This database will be synced or continously replicated to the central database.
+
+Next, you can choose a one-time sync or a continous replication. Even if you go offline, it will be automatically synced once you go online again. But beware, if items have changed both in your TB and in the central database, there might be a sync conflict, and it is unclear which version "wins".
