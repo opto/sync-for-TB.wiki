@@ -1,6 +1,6 @@
 Welcome to the sync-for-TB wiki!
 
-This addon can/will sync selected Thunderbird items (currently tags) to a central database.
+This addon can/will sync selected Thunderbird items (currently tags) to a central database. The tags are attached to the primary email address of that account, so this must be identical in all TB instances.
 
 By connecting several Thunderbird installations to this database, all will provide the same items.
 
