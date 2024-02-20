@@ -19,7 +19,8 @@ More info on https access will follow.
 
 # Setting up in Thunderbird
 
-Install the addon and open its options tab (Extra->addons, search on addons.thunderbird.net or use cog wheel-> install from file).
+Install the addon (Extra->addons, search on addons.thunderbird.net or use cog wheel-> install from file).
+Next, open its options tab (Extra->addons, click the wrench icon next to the addon name).
 
 Set database name with user/password as indicated, connect, then load the Thunderbird items into the database inside the addon. This database will be synced or continously replicated to the central database.
 
