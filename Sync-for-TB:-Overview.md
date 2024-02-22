@@ -26,6 +26,6 @@ Set database name with user/password as indicated, connect, then load the Thunde
 
 Next, you can choose a one-time sync or a continous replication. Even if you go offline, it will be automatically synced once you go online again. But beware, if items have changed both in your TB and in the central database, there might be a sync conflict, and it is unclear which version "wins".
 
-#Issues/Bugs
+# Issues/Bugs
 
 If you have problems, please enter an issue here: https://github.com/opto/sync-for-TB/issues
